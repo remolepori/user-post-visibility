@@ -1,4 +1,4 @@
-<h2>User Post Visibility (Wordpress Plugin)</h2>
+# User Post Visibility (Wordpress Plugin)
 
-<h4>Beschreibung:</h4>
+## Beschreibung
 Zeigt Beiträge oder CPTs nur ausgewählten Benutzern an.
